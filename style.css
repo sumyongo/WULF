@@ -164,3 +164,15 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); margin-bottom: 18px; color: var(--
 .who h3 { font-size: 2.6rem; color: var(--ink); }
 .who .small { margin: 0; text-transform: uppercase; letter-spacing: 3px; font-size: 0.8rem; color: var(--red); }
 @keyframes floaty { 0%, 100% { margin-top: 0; } 50% { margin-top: -10px; } }
+
+/* symbols */
+.weave { height: auto; background: var(--ink); animation: none; overflow: hidden; border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold); }
+.weave.small { height: auto; }
+.sym-track { display: flex; align-items: center; width: max-content; padding: 12px 0; animation: symslide 60s linear infinite; }
+.weave.small .sym-track { padding: 7px 0; animation-duration: 80s; animation-direction: reverse; }
+.sym { display: block; margin: 0 30px; color: var(--gold); }
+.sym:nth-child(3n+2) { color: var(--red); }
+.sym:nth-child(3n) { color: var(--cream); }
+.sym svg { display: block; width: 38px; height: 38px; }
+.weave.small .sym svg { width: 24px; height: 24px; }
+@keyframes symslide { to { transform: translateX(-50%); } }
