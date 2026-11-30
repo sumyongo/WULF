@@ -143,3 +143,11 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); margin-bottom: 18px; color: var(--
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .rise, .js .reveal { opacity: 1; transform: none; }
 }
+
+/* gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 30px; }
+.g-item { animation: floaty 6s ease-in-out infinite; }
+.g-item:nth-child(2n) { animation-delay: -2s; }
+.g-item:nth-child(3n) { animation-delay: -4s; }
+.g-item .frame img { aspect-ratio: 1; }
+@keyframes floaty { 0%, 100% { margin-top: 0; } 50% { margin-top: -10px; } }
