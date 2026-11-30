@@ -151,3 +151,16 @@ h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); margin-bottom: 18px; color: var(--
 .g-item:nth-child(3n) { animation-delay: -4s; }
 .g-item .frame img { aspect-ratio: 1; }
 @keyframes floaty { 0%, 100% { margin-top: 0; } 50% { margin-top: -10px; } }
+
+/* our story */
+.hero.sub { min-height: 70vh; padding-bottom: 100px; }
+.mail-line { font-size: 1.3rem; color: var(--red); font-weight: bold; }
+.founded { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 30px; margin: 30px auto; }
+.when { display: flex; flex-direction: column; align-items: center; background: var(--weave) repeat; background-size: 48px 24px; padding: 10px; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3); animation: floaty 6s ease-in-out infinite; }
+.when > * { background: var(--ink); color: #fff; width: 100%; text-align: center; padding: 2px 30px; }
+.when .day { font-size: 4.5rem; line-height: 1.1; color: var(--gold); padding-top: 12px; }
+.when .month { text-transform: uppercase; letter-spacing: 4px; }
+.when .year { color: var(--red); font-size: 1.4rem; padding-bottom: 12px; }
+.who h3 { font-size: 2.6rem; color: var(--ink); }
+.who .small { margin: 0; text-transform: uppercase; letter-spacing: 3px; font-size: 0.8rem; color: var(--red); }
+@keyframes floaty { 0%, 100% { margin-top: 0; } 50% { margin-top: -10px; } }
